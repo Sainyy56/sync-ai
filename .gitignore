@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+credentials.json
+token.json
+.env
+evaluation-results*.json
+
+# Secrets and private data
+.venv/
+.env
+.env.*
+credentials.json
+token.json
+client_secret*.json
+data/
+
+# Generated files
+__pycache__/
+.pytest_cache/
+*.pyc
+*.bak
+*.zip
+.DS_Store
+evaluation-results*.json
