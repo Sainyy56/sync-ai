@@ -459,7 +459,7 @@ These are results from the author's live macOS test session on 30 December 2026,
 | Initial sync duration | Approximately 18.30 seconds |
 | First full live RAG benchmark with Qwen 2.5 Coder 7B | 30/33 passed (90.91%) using automated screening |
 | Three initially failing benchmark questions after fixes | All three passed individually, including broad compliance, SOP and refund summaries |
-| Final complete benchmark after fixes | Not yet recorded; do not infer 33/33 from targeted tests |
+| Final complete benchmark after fixes | 33/33 passed (100% on the supplied benchmark) |
 
 The benchmark evaluates question answering, citations, out-of-scope refusal, archived policies, OCR, tables, Latin-1 text and greetings against a fictional Nimbus Retail corpus. Regex-based checks are screening criteria; humans still need to review answers and sources. The four ingestion failures were expected edge cases: unsupported image, corrupt PDF, password-protected PDF and empty text file.
 
@@ -512,3 +512,9 @@ No license file was present in the reviewed repository. Public visibility is not
 **Sainy Verma** — [GitHub @Sainyy56](https://github.com/Sainyy56)
 
 Built as an independent AI platform engineering project, with an emphasis on local inference, document-grounded context and verifiable responses.
+
+## Final Evaluation
+
+13/13 unit tests, 33/33 benchmark questions and 4/4 lifecycle query tests passed.
+
+[Full evaluation report](docs/EVALUATION.md)
